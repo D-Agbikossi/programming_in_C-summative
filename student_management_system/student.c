@@ -223,7 +223,7 @@ int find_student_by_id(int id) {
 // Find student by name (returns index or -1)
 int find_student_by_name(const char *name) {
     for (int i = 0; i < num_students; i++) {
-        if (strcasecmp(students[i].name, name) == 0) {
+        if (strncmp(students[i].name, name) == 0) {
             return i;
         }
     }

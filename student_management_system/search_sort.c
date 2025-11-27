@@ -118,7 +118,7 @@ void bubble_sort_by_id(void) {
 void bubble_sort_by_name(void) {
     for (int i = 0; i < num_students - 1; i++) {
         for (int j = 0; j < num_students - i - 1; j++) {
-            if (strcasecmp(students[j].name, students[j + 1].name) > 0) {
+            if (strncmp(students[j].name, students[j + 1].name) > 0) {
                 Student temp = students[j];
                 students[j] = students[j + 1];
                 students[j + 1] = temp;

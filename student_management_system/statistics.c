@@ -151,7 +151,7 @@ void top_student_per_course(void) {
     for (int i = 0; i < num_students; i++) {
         int found = 0;
         for (int j = 0; j < num_courses; j++) {
-            if (strcasecmp(students[i].course, courses[j]) == 0) {
+            if (strncmp(students[i].course, courses[j]) == 0) {
                 found = 1;
                 break;
             }
